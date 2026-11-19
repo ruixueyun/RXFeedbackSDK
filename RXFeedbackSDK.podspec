@@ -8,7 +8,7 @@
 
 Pod::Spec.new do |s|
   s.name             = 'RXFeedbackSDK'
-  s.version          = '4.1.2'
+  s.version          = '4.0.0.1001'
   s.summary          = 'RXFeedbackSDK framework.'
 
 # This description is used to generate tags and improve searc results.
@@ -45,7 +45,8 @@ TODO: Add long description of the pod here.
   # s.public_header_files = 'Pod/Classes/**/*.h'
 #
   s.platform = :ios, '15.0'
-  s.dependency 'RXSDK_Pure'
-  s.dependency 'RXLanguageKit'
+  s.dependency 'RXSDK_Pure', '4.0.0.1001'
+  s.dependency 'RXLanguageKit', '4.0.0.1001'
+  s.dependency 'RXPublicToolKit', '4.0.0.1001'
   
 end
