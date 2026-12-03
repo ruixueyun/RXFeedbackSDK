@@ -8,7 +8,7 @@
 
 Pod::Spec.new do |s|
   s.name             = 'RXFeedbackSDK'
-  s.version          = '4.1.2'
+  s.version          = '4.1.5'
   s.summary          = 'RXFeedbackSDK framework.'
 
 # This description is used to generate tags and improve searc results.
